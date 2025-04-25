@@ -7,7 +7,7 @@ This datapack was created for the Ollie Bye community and adds a lot of features
 
 ## Additions
 
-This datapack adds a few features, which include:
+This datapack adds a few features, which include, but are not limited to:
 
     Custom Crafting
     New Metals
@@ -35,5 +35,7 @@ This datapack adds a few features, which include:
 | Enchants  | Shiro's Luck  | ³  |
 
 ¹ Inspired by Fruits & Juices.
+
 ² Left blank.
+
 ³ Only obtainable by crafting a specific item with the enchantment.
