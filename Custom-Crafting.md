@@ -1,6 +1,8 @@
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfsf5xViBg9fTf9sf3ti9JJnf0LPeg7Uzioon3vm_EOUde6iwmpcVYz7530kRfYsaedJsJLkmqrco9CnMduHakeoRTYddYB8k6N0Oq0yaW_QGIWQEjX7txn4JyOavQhNg=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
+
 # Custom Crafting
 
-This datapacks adds 2 new crafting tables, the Oily Crafting Table and the Juicer (inspired by Fruits & Juices).
+This datapacks adds two new crafting tables, the Oily Crafting Table and the Juicer, which is inspired by Fruits & Juices.
 
 ## Oily Crafting Table
 
