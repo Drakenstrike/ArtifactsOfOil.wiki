@@ -1,3 +1,5 @@
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfsf5xViBg9fTf9sf3ti9JJnf0LPeg7Uzioon3vm_EOUde6iwmpcVYz7530kRfYsaedJsJLkmqrco9CnMduHakeoRTYddYB8k6N0Oq0yaW_QGIWQEjX7txn4JyOavQhNg=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
+
 # Foods
 
 This datapacks adds a grand total of 14 new food items, 5 of these are new fruits, 6 are fruit juices, and 3 are server member-inspired food items.
