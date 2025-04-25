@@ -27,4 +27,4 @@ This datapack adds a few features, which include:
 | Armor  | Steel Armor  | Oily Crafter  |
 | Armor  | Mythril Armor  | Oily Crafter  |
 
-[^1]:Inspired by Fruits & Juices.
+[^1]: Inspired by Fruits & Juices.
