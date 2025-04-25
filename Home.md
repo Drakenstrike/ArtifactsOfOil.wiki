@@ -34,6 +34,9 @@ This datapack adds a few features, which include, but are not limited to:
 | Fruits  | Fruit Juices  | Juicer  |
 | Enchants  | Shiro's Luck  | ³  |
 
+***
+
+Footnotes
 
 ***
 
