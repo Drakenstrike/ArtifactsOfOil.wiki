@@ -76,4 +76,4 @@ The ancient cuirass is a three plated golden cuirass with stats equal to those o
 
 ## Footnotes
 
-¹: This item has been added as a special thanks to Diego I de Persia for contributing to the SMP.
+¹ This item has been added as a special thanks to Diego I de Persia for contributing to the SMP.
