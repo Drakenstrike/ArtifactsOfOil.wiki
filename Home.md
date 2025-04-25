@@ -4,8 +4,6 @@
 
 This datapack was created for the Ollie Bye community and brings in many new features, some of which allude to certain members of the server. This datapack works on version 1.21.4 of the game.
 
-***
-
 ## Additions
 
 This datapack adds a few features, which include, but are not limited to:
