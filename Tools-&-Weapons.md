@@ -1,3 +1,5 @@
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfsf5xViBg9fTf9sf3ti9JJnf0LPeg7Uzioon3vm_EOUde6iwmpcVYz7530kRfYsaedJsJLkmqrco9CnMduHakeoRTYddYB8k6N0Oq0yaW_QGIWQEjX7txn4JyOavQhNg=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
+
 # Tools & Weapons
 
 This datapack adds 6 new tools and weapons to the game which are inspired on members of the server. These tools are known as Artifacts and crafting them can take some time, but all of them have stats that are superior to vanilla tools or  have abilities that can become quite useful in combat.
