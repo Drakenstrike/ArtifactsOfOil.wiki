@@ -1,3 +1,5 @@
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfsf5xViBg9fTf9sf3ti9JJnf0LPeg7Uzioon3vm_EOUde6iwmpcVYz7530kRfYsaedJsJLkmqrco9CnMduHakeoRTYddYB8k6N0Oq0yaW_QGIWQEjX7txn4JyOavQhNg=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
+
 # Metals
 
 This datapacks adds 2 new metals to the game as well as 3 alloys for one of those metals.
