@@ -19,5 +19,12 @@ This datapack adds a few features, which include:
 
 | Type  | Additions | Crafter Used |
 | ------------- | ------------- | ------------- |
-| Custom Crafting  | Oily Crafting Table  | Crafting Table  |
+| Custom Crafting  | Oily Crafting Table[^1]  | Crafting Table  |
 | Custom Crafting  | Juicer  | Crafting Table  |
+| Metals  | Steel  | Oily Crafter  |
+| Metals  | Steel Alloys  | Oily Crafter  |
+| Metals  | Mythril  | Environment  |
+| Armor  | Steel Armor  | Oily Crafter  |
+| Armor  | Mythril Armor  | Oily Crafter  |
+
+[^1]:Inspired by Fruits & Juices.
