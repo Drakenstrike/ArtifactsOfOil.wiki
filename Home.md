@@ -19,12 +19,21 @@ This datapack adds a few features, which include:
 
 | Type  | Additions | Crafter Used |
 | ------------- | ------------- | ------------- |
-| Custom Crafting  | Oily Crafting Table[<a href="footnote-1"><sup>¹</sup></a>]  | Crafting Table  |
-| Custom Crafting  | Juicer  | Crafting Table  |
+| Custom Crafting  | Oily Crafting Table  | Crafting Table  |
+| Custom Crafting  | Juicer¹  | Crafting Table  |
 | Metals  | Steel  | Oily Crafter  |
 | Metals  | Steel Alloys  | Oily Crafter  |
 | Metals  | Mythril  | Environment  |
 | Armor  | Steel Armor  | Oily Crafter  |
 | Armor  | Mythril Armor  | Oily Crafter  |
+| Blocks  | Dodoid Block  | Crafting Table  |
+| Fruits  | Cononoda Potato  | Crafting Table  |
+| Fruits  | Blue Mellon  | Crafting Table  |
+| Fruits  | Pomy's Stew  | Oily Crafter  |
+| Fruits  | New Fruits  | ²  |
+| Fruits  | Fruit Juices  | Juicer  |
+| Enchants  | Shiro's Luck  | ³  |
 
-<a name="footnote-1"></a>**¹** Inspired by Fruits & Juices.
+¹ Inspired by Fruits & Juices.
+² Left blank.
+³ Only obtainable by crafting a specific item with the enchantment.
