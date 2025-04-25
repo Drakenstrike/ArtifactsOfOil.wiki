@@ -1,8 +1,8 @@
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe7S-726kcRhfWpJ0BxSkFJ8LXOIrCMPWZRDIwf5anKrAEY_rPYV0eE-Gpw7R6iYuFHOukCMv8Z0wzehk2Ch9N91H4eD6FteETBLQ-__xjRcP4WSb0GQF-mqnPD5LbB5nQ=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
+
 # Artifacts of Oil Datapack Wiki
 
 This datapack was created for the Ollie Bye community and brings in many new features, some of which allude to certain members of the server. This datapack works on version 1.21.4 of the game.
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe7S-726kcRhfWpJ0BxSkFJ8LXOIrCMPWZRDIwf5anKrAEY_rPYV0eE-Gpw7R6iYuFHOukCMv8Z0wzehk2Ch9N91H4eD6FteETBLQ-__xjRcP4WSb0GQF-mqnPD5LbB5nQ=s800?key=gGDG6LUJXa9oyYWOXnmsxBGA)
 
 ***
 
